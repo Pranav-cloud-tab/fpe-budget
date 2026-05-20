@@ -1,0 +1,39 @@
+# ── Python ──
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+dist/
+build/
+*.db
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ── Environment ──
+.env
+.env.*
+!.env.example
+
+# ── Node ──
+node_modules/
+dist/
+.vite/
+
+# ── IDE ──
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# ── Docker ──
+postgres_data/
+
+# ── Backups (contain DB dumps) ──
+backups/
+
+# ── Poetry ──
+poetry.lock
